@@ -95,6 +95,7 @@ function CertificateTicketCard({
           <span className="flex items-center gap-1.5">
             <Calendar className="w-3.5 h-3.5 text-[#5CE1FF]" />
             {item.issueDate}
+            {item.expiryDate ? ` · Exp ${item.expiryDate}` : ""}
           </span>
           {item.credentialId && (
             <span className="flex items-center gap-1 font-mono text-[11px] text-volt-lime break-all">
@@ -184,7 +185,11 @@ export function Certifications() {
 
         {/* Featured Certificate Cards with Visual Previews */}
         {visualCertificates.length > 0 && (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 mb-8">
+          <div
+            className={`grid grid-cols-1 md:grid-cols-2 ${
+              visualCertificates.length === 3 ? "lg:grid-cols-3" : ""
+            } gap-6 sm:gap-8 mb-8`}
+          >
             {visualCertificates.map((item) => (
               <CertificateTicketCard
                 key={item.id}
@@ -236,6 +241,9 @@ export function Certifications() {
                     {selectedCertificate.issuer}
                   </span>
                   <span>Issued {selectedCertificate.issueDate}</span>
+                  {selectedCertificate.expiryDate && (
+                    <span>Expires {selectedCertificate.expiryDate}</span>
+                  )}
                   {selectedCertificate.credentialId && (
                     <span className="text-volt-lime">
                       ID: {selectedCertificate.credentialId}

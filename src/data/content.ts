@@ -84,6 +84,7 @@ export interface CertificationItem {
   title: string;
   issuer: string;
   issueDate: string;
+  expiryDate?: string;
   credentialId?: string;
   verificationUrl?: string; // Only populated if a specific credential verification URL exists
   image?: string;
@@ -443,6 +444,17 @@ export const portfolioContent = {
       {
         id: "cert-4",
         number: "REC-04",
+        title: "AI-Powered Performance Ads Certification",
+        issuer: "Google Ads",
+        issueDate: "Mar 08, 2026",
+        expiryDate: "Mar 08, 2027",
+        credentialId: "176403837",
+        badge: "Google Certified",
+        image: "/certificates/google-ads-ai-performance.jpg",
+      },
+      {
+        id: "cert-5",
+        number: "REC-05",
         title: "AWS Cloud Club APSIT Volunteer & Contributor",
         issuer: "AWS Cloud Club APSIT",
         issueDate: "2026",
@@ -450,16 +462,16 @@ export const portfolioContent = {
         // No specific verification URL for internal campus club accreditation
       },
       {
-        id: "cert-5",
-        number: "REC-05",
+        id: "cert-6",
+        number: "REC-06",
         title: "Video Editing & Digital Content Production",
         issuer: "Adobe Premiere Pro & Canva",
         issueDate: "2025",
         credentialId: "MEDIA-CREATIVE-2025",
       },
       {
-        id: "cert-6",
-        number: "REC-06",
+        id: "cert-7",
+        number: "REC-07",
         title: "Web Development Foundations (React & Node.js)",
         issuer: "Frontend & Backend Development",
         issueDate: "2025",

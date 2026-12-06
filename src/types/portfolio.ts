@@ -68,6 +68,8 @@ export interface CertificationItem {
   expiryDate?: string;
   credentialUrl?: string;
   credentialId?: string;
+  image?: string;
+  badge?: string;
 }
 
 export interface NavItem {

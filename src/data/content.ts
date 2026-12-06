@@ -86,6 +86,8 @@ export interface CertificationItem {
   issueDate: string;
   credentialId?: string;
   verificationUrl?: string; // Only populated if a specific credential verification URL exists
+  image?: string;
+  badge?: string;
 }
 
 export const portfolioContent = {
@@ -412,6 +414,25 @@ export const portfolioContent = {
       {
         id: "cert-1",
         number: "REC-01",
+        title: "Introduction to Amazon Simple Storage Service (S3)",
+        issuer: "AWS Training & Certification",
+        issueDate: "Dec 05, 2026",
+        badge: "Completion Certificate",
+        image: "/certificates/aws-s3-completion.jpg",
+      },
+      {
+        id: "cert-2",
+        number: "REC-02",
+        title: "MERN Full Stack Development With Project",
+        issuer: "EduSkills Academy",
+        issueDate: "Dec 05, 2026",
+        credentialId: "2026-95A1DFAE0B",
+        badge: "8-Week Internship",
+        image: "/certificates/eduskills-mern-internship.jpg",
+      },
+      {
+        id: "cert-3",
+        number: "REC-03",
         title: "AWS Cloud Club APSIT Volunteer & Contributor",
         issuer: "AWS Cloud Club APSIT",
         issueDate: "2026",
@@ -419,16 +440,16 @@ export const portfolioContent = {
         // No specific verification URL for internal campus club accreditation
       },
       {
-        id: "cert-2",
-        number: "REC-02",
+        id: "cert-4",
+        number: "REC-04",
         title: "Video Editing & Digital Content Production",
         issuer: "Adobe Premiere Pro & Canva",
         issueDate: "2025",
         credentialId: "MEDIA-CREATIVE-2025",
       },
       {
-        id: "cert-3",
-        number: "REC-03",
+        id: "cert-5",
+        number: "REC-05",
         title: "Web Development Foundations (React & Node.js)",
         issuer: "Frontend & Backend Development",
         issueDate: "2025",
